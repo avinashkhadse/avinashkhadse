@@ -2,12 +2,12 @@
 
 Software Engineer with 4+ years of experience specializing in **.NET backend development, RESTful APIs, SQL Server, Dapper, and Docker**, building scalable enterprise systems.
 
-### 🔧 Tech Stack
-- **Languages:** C#, SQL, JavaScript, HTML, CSS
-- **Backend & Frameworks:** .NET Core, ASP.NET Web API, ASP.NET MVC, Entity Framework, Dapper, ADO.NET
-- **Frontend:** Angular, jQuery
-- **Databases:** SQL Server, MySQL, Oracle
-- **DevOps & Tools:** Docker, Git, GitHub, GitLab, Postman, Swagger, JIRA
+### Tech Stack
+- **Programming & Querying:** C#, SQL, LINQ, HTML, CSS, JavaScript
+- **Frameworks & Real-Time:** .NET Core, ASP.NET MVC/Web API, Entity Framework, Dapper, ADO.NET, async/await, Microservices, SignalR, WebSockets, Angular, jQuery
+- **Messaging & Caching:** Redis, RabbitMQ, Azure Service Bus (Basic)
+- **Databases & Optimization:** SQL Server, MySQL, Oracle (Stored Procedures, Functions, Indexing, Query Optimization)
+- **Servers, Docker & Tools:** Docker, Linux, IIS, Visual Studio, Git, GitHub, GitLab, Postman, Swagger, JIRA, ClickUp, Monday.com
 
 ### 💼 Experience Highlights
 - **Software Engineer @ GammaStack** *(Apr 2025 – Present)* — Re-architected a 30M+ record ingestion pipeline (~20–30 min → ~5 min using .NET concurrency), REST APIs, and Docker deployments.
